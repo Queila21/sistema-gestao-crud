@@ -1,0 +1,59 @@
+body { 
+    font-family: sans-serif; 
+    background: #f0f2f5; 
+    margin: 20px; 
+    color: #333; 
+}
+h1 { 
+    text-align: center; 
+}
+.container { 
+    display: flex; 
+    gap: 20px; 
+    justify-content: center; 
+}
+.bloco { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    width: 45%; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+input, button { 
+    padding: 8px; 
+    border-radius: 4px; 
+    border: 1px solid #ddd; 
+}
+button { 
+    background: #007bff; 
+    color: white; 
+    cursor: pointer; 
+    border: none; 
+    font-weight: bold; 
+}
+button:hover { 
+    background: #0056b3; 
+}
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+}
+th, td { 
+    padding: 8px; 
+    border-bottom: 1px solid #ddd; 
+    text-align: left; 
+}
+.btn-del { 
+    background: #dc3545; 
+    margin-left: 5px;
+}
+.btn-edit { 
+    background: #ffc107; 
+    color: black; 
+}

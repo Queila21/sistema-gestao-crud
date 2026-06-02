@@ -1,0 +1,44 @@
+# 📋 Sistema de Gestão de Livros e Produtos (CRUD)
+
+Esta é a documentação completa do projeto **Gestão de Livros e Produtos**, desenvolvido como parte das atividades acadêmicas e práticas de desenvolvimento de software e sistemas de banco de dados. O projeto consiste em uma aplicação web full-stack funcional que permite o gerenciamento dinâmico de produtos e livros.
+
+---
+
+## 👤 Informações do Projeto
+* **Desenvolvedora:** Queila alves da silva
+
+* **Data da Tarefa:** 01-06-2026
+* **Ambiente de Desenvolvimento:** Windows (WSL 2 / PowerShell), VS Code
+* **Tipo de Projeto:** CRUD Full-Stack (Front-end integrado ao Back-end e Banco de Dados)
+
+---
+
+## 🛠️ Arquitetura e Tecnologias Utilizadas
+
+O sistema foi estruturado seguindo o modelo clássico de arquitetura cliente-servidor, garantindo a separação de responsabilidades entre a interface visual e a manipulação dos dados:
+
+1. **Front-end (Interface do Usuário):**
+   - **HTML5:** Estruturação semântica dos blocos de gerenciamento, formulários de captura e tabelas de listagem.
+   - **CSS3:** Estilização limpa e moderna (layout baseado em Flexbox com alinhamento central), paleta de cores neutra (`#f0f2f5`), botões com feedbacks visuais claros (azul para salvar, amarelo para edição e vermelho para exclusão).
+   - **JavaScript (Vanilla JS):** Manipulação assíncrona do DOM através da API `fetch`. Implementa as requisições HTTP para comunicação direta com o servidor.
+
+2. **Back-end (Servidor de Aplicação):**
+   - **Node.js / Express:** API RESTful rodando localmente na porta `3000`, responsável por disponibilizar os endpoints `/produtos` e `/livros`, interceptar as requisições do cliente e executar as operações de persistência.
+
+3. **Banco de Dados & Infraestrutura Local:**
+   - **WampServer:** Servidor de desenvolvimento web para Windows que gerencia e encapsula o ambiente local do banco de dados. **É indispensável que ele esteja rodando para que o sistema funcione.**
+   - **MySQL:** Sistema Gerenciador de Banco de Dados (SGBD) relacional onde as tabelas de dados ficam armazenadas.
+   - **phpMyAdmin:** Interface gráfica baseada na web utilizada para criar, monitorar, administrar e inspecionar a base de dados `dsw_crud`.
+
+---
+
+## 🚀 Como Executar o Projeto Localmente
+
+Para colocar a aplicação em funcionamento, siga rigorosamente a ordem dos passos abaixo:
+
+### 1. Preparação do Banco de Dados (WampServer & phpMyAdmin)
+1. Certifique-se de que o **WampServer** está ativo no seu computador (o ícone na barra de tarefas do Windows deve estar na cor verde).
+2. Abra o seu navegador e acesse o **phpMyAdmin** (geralmente via `http://localhost/phpmyadmin`).
+3. Vá até a aba **SQL** (ou clique em "Novo") e execute o comando para criar a base de dados:
+   ```sql
+   CREATE DATABASE dsw_crud;

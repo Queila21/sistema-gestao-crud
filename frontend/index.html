@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Controle CRUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gestão de Livros e Produtos</h1>
+    <div class="container">
+        <div class="bloco">
+            <h2>Produtos</h2>
+            <form id="form-produto">
+                <input type="hidden" id="prod-id">
+                <input type="text" id="prod-nome" placeholder="Nome do Produto" required>
+                <input type="number" id="prod-preco" step="0.01" placeholder="Preço" required>
+                <input type="number" id="prod-estoque" placeholder="Quantidade em Estoque" required>
+                <button type="submit">Guardar Produto</button>
+            </form>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>Preço</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-produtos"></tbody>
+            </table>
+        </div>
+
+        <div class="bloco">
+            <h2>Livros</h2>
+            <form id="form-livro">
+                <input type="hidden" id="livro-id">
+                <input type="text" id="livro-titulo" placeholder="Título do Livro" required>
+                <input type="text" id="livro-autor" placeholder="Autor" required>
+                <input type="number" id="livro-preco" step="0.01" placeholder="Preço" required>
+                <input type="number" id="livro-estoque" placeholder="Estoque" required>
+                <button type="submit">Guardar Livro</button>
+            </form>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Autor</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="lista-livros"></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
